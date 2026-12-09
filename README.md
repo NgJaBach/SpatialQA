@@ -3,6 +3,17 @@
 This is the released code for the paper above, a system for the VLSP 2026 shared task on spatial reasoning
 in textual question answering (ViSPARTQA).
 
+- Shared task: [VLSP 2026 Spatial Reasoning on Textual Question Answering](https://vlsp.org.vn/vlsp2026/eval/spartqa)
+- Team: Hibiscus Company
+- Result: second of three teams in the official results, 0.9469 overall
+
+## Authors
+
+Gia-Bach Nguyen, Anh-Tu Dao, Le-Nam Nguyen, Thien Van Luong
+
+- Business AI Lab, College of Technology, National Economics University, Hanoi, Vietnam
+- Hanoi University of Science and Technology, Hanoi, Vietnam (Anh-Tu Dao)
+
 ## Directory
 
 ```
