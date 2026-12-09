@@ -1,11 +1,11 @@
 # A Training-Free Hybrid of Rule-Based Reasoning and Language Models for Vietnamese Spatial Question Answering
 
-This is the released code for the paper above, a system for the VLSP 2026 shared task on spatial reasoning
-in textual question answering (ViSPARTQA).
+Released code for our system in the VLSP 2026 shared task on spatial reasoning in textual question answering
+(ViSPARTQA).
 
 - Shared task: [VLSP 2026 Spatial Reasoning on Textual Question Answering](https://vlsp.org.vn/vlsp2026/eval/spartqa)
 - Team: Hibiscus Company
-- Result: second of three teams in the official results, 0.9469 overall
+- Result: 🥈 **Second place** in the official results (0.9469 overall)
 
 ## Authors
 
